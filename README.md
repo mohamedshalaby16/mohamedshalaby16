@@ -77,4 +77,4 @@ Password vault with signed, encrypted storage and secure sharing, plus a set of 
 
 ## Contact
 
-[mohamed.khalid.abouelyazid@gmail.com](mailto:mohamed.khalid.abouelyazid@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-khaled-b61782338)
+[mohamed.khalid.abouelyazid@gmail.com](mailto:mohamed.khalid.abouelyazid@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-khalid-b61782338/)
